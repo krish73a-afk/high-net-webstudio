@@ -10,7 +10,7 @@ Open the whole folder in VS Code and choose Open with Live Server on `index.html
 
 - `index.html`: website/digital-services hero, interactive service finder, eight practical reasons to choose the studio, switchable concept preview, completed-work teaser, five-step process, compact pricing, FAQs and enquiry.
 - `services.html`: all eight existing services, original website tiers, scope/revision/source requirements, comparison table and estimator with itemised breakdown.
-- `projects.html`: three live personal projects (Krish Digital Portfolio, Soul Encore and BcaSemA), with their purpose, features and USD budgets.
+- `projects.html`: four personal projects (Krish Digital Portfolio, Soul Encore, BcaSemA and Clip Mcp Studio), with their purpose, features and USD budgets.
 - `demos.html`: all nine fictional business concepts, actual desktop/mobile previews, industry/tier filters, searchable features and contextual quotation links.
 - `restaurant-websites.html`, `fitness-websites.html`, `education-websites.html`, `business-websites.html`: original industry content, practical features, scope boundaries and related work.
 - `privacy.html`: enquiry processing, local preferences, external providers and optional analytics.
